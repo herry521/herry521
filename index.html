@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1024 Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="heading">
+            <h1 class="title">1024</h1>
+            <div class="scores-container">
+                <div class="score-container">
+                    <div class="score-label">分数</div>
+                    <div id="score">0</div>
+                </div>
+                <div class="best-container">
+                    <div class="score-label">最佳</div>
+                    <div id="best-score">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="game-intro">
+            <button id="new-game-button">新游戏</button>
+            <p>使用箭头键移动方块。当两个相同数字的方块碰撞时，它们会合并成一个！</p>
+        </div>
+        <div class="game-container">
+            <div class="game-message" style="display: none;">
+                <p></p>
+                <button class="retry-button">再试一次</button>
+            </div>
+            <div id="game-board"></div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
